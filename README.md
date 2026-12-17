@@ -1,41 +1,76 @@
-const db = globalThis.__B44_DB__ || { auth:{ isAuthenticated: async()=>false, me: async()=>null }, entities:new Proxy({}, { get:()=>({ filter:async()=>[], get:async()=>null, create:async()=>({}), update:async()=>({}), delete:async()=>({}) }) }), integrations:{ Core:{ UploadFile:async()=>({ file_url:'' }) } } };
 
-**Welcome to your Base44 project** 
 
-**About**
+  
+  
+  
+   ## * MY SOCIAL MEDIA : <br>
+<a href="https://Instagram.com/fkvau" target="_blank"><img width="1200" height="1200" alt="2afa1c75-0f02-4bc5-9aa7-b05419cc2e86" src="https://github.com/user-attachments/assets/bba8758d-dfb8-4cae-bd71-ad46cefe68ed" />
+ </a> 
+<a href="https://t.me/mrerror69"><img src="https://github.com/Azim-vau/Azim-vau/blob/main/IMAGE/telegram.png" alt="alt text" width="25" height="25"></a>
+<a href="https://www.facebook.com/azimmahmudofficial" target="_blank"><img src="https://github.com/Azim-vau/Azim-vau/blob/main/IMAGE/facebook.png" alt="alt text" width="25" height="25"></a> <a href="https://youtube.com/MrError69"><img src="https://github.com/Azim-vau/Azim-vau/blob/main/IMAGE/youtube.png" alt="alt text" width="25" height="25"></a> 
+&nbsp;&nbsp;     &nbsp;&nbsp;    &nbsp;&nbsp;   &nbsp;&nbsp;   &nbsp;&nbsp;
+  
+____Programming And Memes____
 
-View and Edit  your app on [db.com](http://db.com) 
+Want to contact <a href="https://github.com/Azim-vau"><b>Mr. Error </a> ?</br><br>
+<img src="https://github.com/Azim-vau/Azim-vau/blob/main/IMAGE/contact.png" alt="alt text" width="25" height="25"> <br>
+CONTACT : forkanbin14@gmail.com</i>  <br> <br> 
 
-This project contains everything you need to run your app locally.
 
-**Edit the code in your local development environment**
+<a href="https://github.com/Azim-Vau/followers">
+<img title="Followers" src="https://img.shields.io/github/followers/Azim-vau?label=Followers&color=blue&style=flat-square"></a>
+<a href="https://github.com/Azim-Vau/termux-style/stargazers/">
+  <a href="https://github.com/Azim-Vau/fcpro">
+    <img alt="Last Commit" src="https://img.shields.io/github/last-commit/Azim-Vau/fcpro.svg"/>
+  </a>
+  <a href="https://github.com/Azim-Vau/fcpro">
+    <img alt="Language" src="https://img.shields.io/github/languages/count/Azim-Vau/fcpro.svg"/>
+  </a>
+  <a href="https://github.com/Azim-Vau/fcpro">
+    <img alt="Starts" src="https://img.shields.io/github/stars/Azim-Vau/fcpro.svg"/>
+  </a>
+<a href="https://github.com/Azim-Vau/fcpro">
+    <img alt="Repo Size" src="https://img.shields.io/github/repo-size/Azim-Vau/fcpro.svg"/>
+  </a>
 
-Any change pushed to the repo will also be reflected in the Base44 Builder.
+<a href="https://github.com/Azim-Vau/fcpro">
+    <img alt="Top Language" src="https://img.shields.io/github/languages/top/Azim-vau/fcpro.svg"/> <a href="https://github.com/Azim-Vau/fcpro">
+    <img alt="Forks" src="https://img.shields.io/github/forks/Azim-vau/fcpro.svg"/>
+  </a>
+</div>
 
-**Prerequisites:** 
+<p align="center">
 
-1. Clone the repository using the project's Git URL 
-2. Navigate to the project directory
-3. Install dependencies: `npm install`
-4. Create an `.env.local` file and set the right environment variables
-
+#### INSTALL TOOL ON TERMUX
+```python
+$ apt update && apt upgrade
+$ apt install python2
+$ pip2 install lolcat
+$ pip2 install mechanize
+$ pip2 install requests bs4
+$ apt install git
+$ git clone https://github.com/forkanbin14/mrerrorpro.git
 ```
-VITE_BASE44_APP_ID=your_app_id
-VITE_BASE44_APP_BASE_URL=your_backend_url
-
-e.g.
-VITE_BASE44_APP_ID=cbef744a8545c389ef439ea6
-VITE_BASE44_APP_BASE_URL=https://my-to-do-list-81bfaad7.db.app
+#### RUN SCRIPT
+```python
+$ cd mrerrorpro
+$ python2 mrerrorpro.py
 ```
 
-Run the app: `npm run dev`
+#### [~] SINGLE COMMAND
 
-**Publish your changes**
+```python
+apt update -y ; apt upgrade -y ; apt install python2 -y ; pip2 install requests ; pip2 install mechanize ; pip2 install lolcat ; pip2 install bs4 ; apt install git -y ; git clone https://github.com/forkanbin14/mrerrorpro ; cd mrerrorpro ; python2 mrerrorpro.py
+```
+<b>DOWNLOAD ACCESS TOKEN APK</b><br>
+ <a href="https://play.google.com/store/apps/details?id=com.proit.thaison.getaccesstokenfacebook">  DOWNLOAD</a>
+</br>
+#### MY SOCIAL MEDIA
 
-Open [db.com](http://db.com) and click on Publish.
+[![](https://img.shields.io/badge/Github-black?logo=Github&logoColor=black&labelColor=white)](https://github.com/forkanbin14)
+[![](https://img.shields.io/badge/Facebook-blue?logo=Facebook&logoColor=blue&labelColor=white)](https://www.facebook.com/azimmahmudofficial)
+[![](https://img.shields.io/badge/Instagram-red?logo=Instagram&logoColor=red&labelColor=white)](https://www.instagram.com/azimmahmud143) 
 
-**Docs & Support**
 
-Documentation: [https://docs.db.com/Integrations/Using-GitHub](https://docs.db.com/Integrations/Using-GitHub)
 
-Support: [https://app.db.com/support](https://app.db.com/support)
+#### THANKS FOR USING MY SCRIPT
